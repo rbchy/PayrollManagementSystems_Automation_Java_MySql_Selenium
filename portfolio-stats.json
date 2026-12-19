@@ -1,0 +1,8 @@
+{
+  "name": "PayrollManagementSystems_Automation_Java_MySql_Selenium",
+  "tests": 260,
+  "result": "260 / 260 · real MySQL",
+  "passed": 260,
+  "skipped": 0,
+  "counted_from": "JUnit reports of the latest green CI run on the default branch"
+}
